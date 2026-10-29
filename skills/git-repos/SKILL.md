@@ -1,6 +1,6 @@
 ---
 name: git-repos
-description: Work with git repositories: fetch, create branches, and create worktrees.
+description: "Work with git repositories: fetch, create branches, and create worktrees."
 ---
 
 # git-repos

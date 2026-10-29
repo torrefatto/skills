@@ -1,6 +1,6 @@
 ---
 name: jj-repos
-description: Work with jj (Jujutsu) repositories: fetch, create bookmarks, and create workspaces.
+description: "Work with jj (Jujutsu) repositories: fetch, create bookmarks, and create workspaces."
 ---
 
 # jj-repos
